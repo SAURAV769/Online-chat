@@ -1,0 +1,5 @@
+{
+  "name": "Firebase Realtime Chat",
+  "description": "A sleek, real-time chat application powered by React and Firebase. Users can join anonymously and start messaging instantly in a beautifully designed interface.",
+  "requestFramePermissions": []
+}
